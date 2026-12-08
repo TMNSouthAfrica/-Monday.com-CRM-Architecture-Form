@@ -1,4 +1,4 @@
-# Clinch Platform Configuration Form
+# Monday.com CRM Architecture Form
 
 Landing page form (The Messenger Network × monday.com) that replaces the monday WorkForm at https://wkf.ms/3TkhMCn.
 Static site: open `index.html` or host the folder anywhere (Netlify, Vercel, GitHub Pages, WordPress embed).
