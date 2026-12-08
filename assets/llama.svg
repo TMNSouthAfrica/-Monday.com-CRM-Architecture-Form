@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" role="img" aria-label="Friendly purple llama">
+  <defs>
+    <radialGradient id="wool" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#9A8CFF"/>
+      <stop offset="1" stop-color="#6254E8"/>
+    </radialGradient>
+    <radialGradient id="face" cx="45%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#B9AFFF"/>
+      <stop offset="1" stop-color="#8576F5"/>
+    </radialGradient>
+  </defs>
+
+  <!-- neck + chest wool -->
+  <g fill="url(#wool)">
+    <path d="M95 250 C90 300 80 340 70 380 L250 380 C240 340 220 300 215 250 Z"/>
+    <circle cx="95" cy="300" r="26"/><circle cx="118" cy="330" r="28"/><circle cx="150" cy="345" r="30"/>
+    <circle cx="186" cy="332" r="28"/><circle cx="214" cy="302" r="26"/><circle cx="88" cy="352" r="26"/>
+    <circle cx="225" cy="352" r="26"/><circle cx="150" cy="300" r="34"/>
+  </g>
+
+  <!-- ears -->
+  <g>
+    <path d="M78 120 C55 70 60 25 80 12 C100 30 108 75 106 118 Z" fill="#6254E8"/>
+    <path d="M82 112 C68 75 70 42 81 30 C93 48 97 80 96 110 Z" fill="#C9C1FF"/>
+    <path d="M222 118 C220 75 228 30 248 12 C268 25 273 70 250 120 Z" fill="#6254E8"/>
+    <path d="M232 110 C231 80 235 48 247 30 C258 42 260 75 246 112 Z" fill="#C9C1FF"/>
+  </g>
+
+  <!-- head -->
+  <path d="M85 120 C80 80 120 62 164 62 C208 62 248 80 243 120 L238 230 C236 268 200 292 164 292 C128 292 92 268 90 230 Z" fill="url(#face)"/>
+
+  <!-- fluffy tuft -->
+  <g fill="url(#wool)">
+    <circle cx="112" cy="88" r="28"/><circle cx="140" cy="68" r="30"/><circle cx="172" cy="62" r="31"/>
+    <circle cx="204" cy="72" r="29"/><circle cx="226" cy="96" r="24"/><circle cx="98" cy="112" r="20"/>
+    <circle cx="128" cy="100" r="24"/><circle cx="160" cy="92" r="26"/><circle cx="192" cy="98" r="24"/>
+    <circle cx="150" cy="44" r="20"/><circle cx="186" cy="40" r="18"/>
+  </g>
+  <!-- curl highlights -->
+  <g fill="none" stroke="#B4AAFF" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M128 64 q10 -10 20 0"/><path d="M168 50 q10 -10 20 0"/><path d="M110 92 q8 -8 16 0"/>
+    <path d="M196 70 q9 -9 18 0"/><path d="M150 84 q9 -9 18 0"/>
+  </g>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="128" cy="168" rx="17" ry="20" fill="#fff"/>
+    <ellipse cx="200" cy="168" rx="17" ry="20" fill="#fff"/>
+    <circle cx="132" cy="172" r="11" fill="#1E1A4D"/>
+    <circle cx="204" cy="172" r="11" fill="#1E1A4D"/>
+    <circle cx="136" cy="167" r="4" fill="#fff"/>
+    <circle cx="208" cy="167" r="4" fill="#fff"/>
+    <path d="M110 146 q18 -12 34 -2" stroke="#4A3DC4" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M184 144 q16 -10 34 2" stroke="#4A3DC4" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- cheeks -->
+  <ellipse cx="110" cy="210" rx="13" ry="8" fill="#FF8FB8" opacity=".55"/>
+  <ellipse cx="218" cy="210" rx="13" ry="8" fill="#FF8FB8" opacity=".55"/>
+
+  <!-- snout -->
+  <ellipse cx="164" cy="232" rx="50" ry="40" fill="#E4DFFF"/>
+  <path d="M150 216 q14 10 28 0" stroke="#2B2560" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M164 222 v14" stroke="#2B2560" stroke-width="5" stroke-linecap="round"/>
+  <path d="M140 246 q24 20 48 0" stroke="#2B2560" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
